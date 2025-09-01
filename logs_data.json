@@ -1,0 +1,191 @@
+[
+    {
+        "TimeGenerated": "2025-08-22 17:28:29",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:29",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4624,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12544,
+        "Message": "('S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', 'S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', '5', 'Advapi  ', 'Negotiate', '-', '{00000000-0000-0000-0000-000000000000}', '-', '-', '0', '0x4b8', 'C:\\\\Windows\\\\System32\\\\services.exe', '-', '-', '%%1833', '-', '-', '-', '-', '%%1843', '0x0', '%%1842')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:28",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:33",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:33",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4624,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12544,
+        "Message": "('S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', 'S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', '5', 'Advapi  ', 'Negotiate', '-', '{00000000-0000-0000-0000-000000000000}', '-', '-', '0', '0x4b8', 'C:\\\\Windows\\\\System32\\\\services.exe', '-', '-', '%%1833', '-', '-', '-', '-', '%%1843', '0x0', '%%1842')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:47",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 5058,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12292,
+        "Message": "('S-1-5-21-1400216040-431689666-2944677440-1001', 'rohit', 'LAPTOP-VPO9FDQD', '0x74653cd', '11000', '2025-08-22T11:58:45.7911249Z', 'Microsoft Software Key Storage Provider', 'ECDSA_P256', 'ChromeMetricsTestKey', '%%2500', 'C:\\\\Users\\\\rohit\\\\AppData\\\\Roaming\\\\Microsoft\\\\Crypto\\\\Keys\\\\1e313dfb17707690d41bc1ce552b952a_42400e71-19c2-4625-8761-b40ef89b3dbf', '%%2457', '0x0')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:47",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 5059,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12292,
+        "Message": "('S-1-5-21-1400216040-431689666-2944677440-1001', 'rohit', 'LAPTOP-VPO9FDQD', '0x74653cd', '11000', '2025-08-22T11:58:45.7911249Z', 'Microsoft Software Key Storage Provider', 'ECDSA_P256', 'ChromeMetricsTestKey', '%%2500', '%%2464', '0x0')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:47",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 5061,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12290,
+        "Message": "('S-1-5-21-1400216040-431689666-2944677440-1001', 'rohit', 'LAPTOP-VPO9FDQD', '0x74653cd', 'Microsoft Software Key Storage Provider', 'ECDSA_P256', 'ChromeMetricsTestKey', '%%2500', '%%2480', '0x0')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:55",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 5379,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 13824,
+        "Message": "('S-1-5-21-1400216040-431689666-2944677440-1001', 'rohit', 'LAPTOP-VPO9FDQD', '0x74653cd', 'MicrosoftAccount:user=rohithmurug@outlook.com', '0', '1', '%%8100', '0', '2025-08-22T11:51:08.5800325Z', '2196')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:28:57",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 5379,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 13824,
+        "Message": "('S-1-5-21-1400216040-431689666-2944677440-1001', 'rohit', 'LAPTOP-VPO9FDQD', '0x74653cd', 'MicrosoftAccount:user=rohithmurug@outlook.com', '0', '1', '%%8100', '0', '2025-08-22T11:51:08.5800325Z', '2196')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:29:51",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4799,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 13826,
+        "Message": "('Administrators', 'Builtin', 'S-1-5-32-544', 'S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', '0x4e34', 'C:\\\\Windows\\\\System32\\\\svchost.exe')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:29:46",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:29:46",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4624,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12544,
+        "Message": "('S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', 'S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', '5', 'Advapi  ', 'Negotiate', '-', '{00000000-0000-0000-0000-000000000000}', '-', '-', '0', '0x4b8', 'C:\\\\Windows\\\\System32\\\\services.exe', '-', '-', '%%1833', '-', '-', '-', '-', '%%1843', '0x0', '%%1842')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:34:51",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:34:51",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4624,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12544,
+        "Message": "('S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', 'S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', '5', 'Advapi  ', 'Negotiate', '-', '{00000000-0000-0000-0000-000000000000}', '-', '-', '0', '0x4b8', 'C:\\\\Windows\\\\System32\\\\services.exe', '-', '-', '%%1833', '-', '-', '-', '-', '%%1843', '0x0', '%%1842')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:34:55",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:34:55",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4624,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12544,
+        "Message": "('S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', 'S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', '5', 'Advapi  ', 'Negotiate', '-', '{00000000-0000-0000-0000-000000000000}', '-', '-', '0', '0x4b8', 'C:\\\\Windows\\\\System32\\\\services.exe', '-', '-', '%%1833', '-', '-', '-', '-', '%%1843', '0x0', '%%1842')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:35:16",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:35:16",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4624,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12544,
+        "Message": "('S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', 'S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', '5', 'Advapi  ', 'Negotiate', '-', '{00000000-0000-0000-0000-000000000000}', '-', '-', '0', '0x4b8', 'C:\\\\Windows\\\\System32\\\\services.exe', '-', '-', '%%1833', '-', '-', '-', '-', '%%1843', '0x0', '%%1842')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:38:27",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4672,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12548,
+        "Message": "('S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', 'SeAssignPrimaryTokenPrivilege\\r\\n\\t\\t\\tSeTcbPrivilege\\r\\n\\t\\t\\tSeSecurityPrivilege\\r\\n\\t\\t\\tSeTakeOwnershipPrivilege\\r\\n\\t\\t\\tSeLoadDriverPrivilege\\r\\n\\t\\t\\tSeBackupPrivilege\\r\\n\\t\\t\\tSeRestorePrivilege\\r\\n\\t\\t\\tSeDebugPrivilege\\r\\n\\t\\t\\tSeAuditPrivilege\\r\\n\\t\\t\\tSeSystemEnvironmentPrivilege\\r\\n\\t\\t\\tSeImpersonatePrivilege\\r\\n\\t\\t\\tSeDelegateSessionUserImpersonatePrivilege')"
+    },
+    {
+        "TimeGenerated": "2025-08-22 17:38:27",
+        "SourceName": "Microsoft-Windows-Security-Auditing",
+        "EventID": 4624,
+        "EventType": 8,
+        "Severity": "Success Audit",
+        "Category": 12544,
+        "Message": "('S-1-5-18', 'LAPTOP-VPO9FDQD$', 'WORKGROUP', '0x3e7', 'S-1-5-18', 'SYSTEM', 'NT AUTHORITY', '0x3e7', '5', 'Advapi  ', 'Negotiate', '-', '{00000000-0000-0000-0000-000000000000}', '-', '-', '0', '0x4b8', 'C:\\\\Windows\\\\System32\\\\services.exe', '-', '-', '%%1833', '-', '-', '-', '-', '%%1843', '0x0', '%%1842')"
+    }
+]

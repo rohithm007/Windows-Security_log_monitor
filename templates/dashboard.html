@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Windows Log Monitor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body class="bg-gray-100 p-6">
+    <h1 class="text-4xl font-bold mb-6 text-center text-blue-700">Windows Log Monitoring Dashboard</h1>
+    
+    <!-- Top Stats -->
+    <div class="grid grid-cols-3 gap-4 mb-6">
+        <div class="bg-white shadow p-4 rounded-lg text-center">
+            <h2 class="text-xl font-semibold">Total Logs</h2>
+            <p id="logCount" class="text-4xl font-bold text-blue-600">0</p>
+        </div>
+        <div class="bg-white shadow p-4 rounded-lg text-center">
+            <h2 class="text-xl font-semibold">Critical Alerts</h2>
+            <p id="alertCount" class="text-4xl font-bold text-red-600">0</p>
+        </div>
+        <div class="bg-white shadow p-4 rounded-lg text-center">
+            <h2 class="text-xl font-semibold">Last Updated</h2>
+            <p id="lastUpdate" class="text-lg font-medium text-gray-700">--</p>
+        </div>
+    </div>
+
+    <!-- Chart -->
+    <div class="bg-white shadow p-4 rounded-lg mb-6">
+        <h2 class="text-xl font-semibold mb-2">Log Events Over Time</h2>
+        <canvas id="logChart" height="100"></canvas>
+    </div>
+
+    <!-- Recent Logs Table -->
+    <div class="bg-white shadow p-4 rounded-lg">
+        <h2 class="text-xl font-semibold mb-2">Recent Logs</h2>
+        <div class="overflow-y-auto max-h-64 border rounded-lg">
+            <table class="table-auto w-full text-sm">
+                <thead class="bg-gray-200 sticky top-0">
+                    <tr>
+                        <th class="px-2 py-1">Time</th>
+                        <th class="px-2 py-1">Source</th>
+                        <th class="px-2 py-1">Event ID</th>
+                        <th class="px-2 py-1">Message</th>
+                    </tr>
+                </thead>
+                <tbody id="logTable" class="divide-y divide-gray-200"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        const wsProtocol = location.protocol === 'https:' ? 'wss' : 'ws';
+        const ws = new WebSocket(`${wsProtocol}://${location.host}/ws`);
+
+        const logCountEl = document.getElementById('logCount');
+        const alertCountEl = document.getElementById('alertCount');
+        const lastUpdateEl = document.getElementById('lastUpdate');
+        const logTableEl = document.getElementById('logTable');
+        
+        let alertCounter = 0;
+
+        // Chart.js setup
+        const chartCtx = document.getElementById('logChart').getContext('2d');
+        const logChart = new Chart(chartCtx, {
+            type: 'line',
+            data: {
+                labels: [],
+                datasets: [{
+                    label: 'Logs Captured',
+                    data: [],
+                    borderColor: 'rgb(75, 192, 192)',
+                    backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                    fill: true,
+                    tension: 0.3
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: { legend: { display: false } }
+            }
+        });
+
+        // WebSocket listener
+        ws.onmessage = (event) => {
+            const data = JSON.parse(event.data);
+            logCountEl.textContent = data.total_logs;
+            lastUpdateEl.textContent = new Date().toLocaleTimeString();
+
+            // Update chart
+            logChart.data.labels.push(new Date().toLocaleTimeString());
+            logChart.data.datasets[0].data.push(data.total_logs);
+            if (logChart.data.labels.length > 15) {  // keep chart clean
+                logChart.data.labels.shift();
+                logChart.data.datasets[0].data.shift();
+            }
+            logChart.update();
+
+            // Add to table
+            const row = document.createElement('tr');
+            row.classList.add("hover:bg-gray-100");
+            row.innerHTML = `
+                <td class="px-2 py-1">${data.new_log.TimeGenerated}</td>
+                <td class="px-2 py-1">${data.new_log.SourceName}</td>
+                <td class="px-2 py-1 font-semibold">${data.new_log.EventID}</td>
+                <td class="px-2 py-1 truncate max-w-xs">${data.new_log.Message}</td>
+            `;
+            logTableEl.prepend(row);
+
+            // Alert Handling
+            if (data.alert) {
+                alertCounter++;
+                alertCountEl.textContent = alertCounter;
+                row.classList.add("bg-red-100");
+                alert(`⚠️ Security Alert! Event ID: ${data.new_log.EventID}`);
+            }
+        };
+    </script>
+</body>
+</html>
